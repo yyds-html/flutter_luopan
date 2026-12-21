@@ -2,7 +2,7 @@
 <html lang="zh-CN">
 <head>
   <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
   <title>隐私保护政策 - 印占星盘 & 落盘 | Privacy Policy</title>
   <meta name="description" content="印占星盘（Vedic）与落盘（LuoPan）应用的隐私保护政策，阐明数据处理原则、权限使用规范与用户隐私权利。">
   <style>
@@ -267,14 +267,38 @@
       color: var(--accent);
     }
 
-    @media (max-width: 600px) {
-      .article-card {
-        padding: 24px 18px;
-        border-radius: 14px;
-      }
-      h1 {
-        font-size: 1.6rem;
-      }
+    @media (max-width: 640px) {
+      html { -webkit-text-size-adjust: 100%; }
+      body { overflow-wrap: anywhere; word-break: break-word; }
+      header { padding: 12px 16px; }
+      .header-content { padding: 12px 16px; }
+      .logo { gap: 8px; font-size: 1rem; }
+      .logo-badge { width: 22px; height: 22px; }
+      .lang-btn { padding: 6px 12px; font-size: 0.8rem; white-space: nowrap; }
+      main { margin: 16px auto 40px; padding: 0 12px; }
+      .article-card { padding: 20px 16px; border-radius: 14px; }
+      .meta { gap: 6px 10px; margin-bottom: 18px; font-size: 0.78rem; }
+      .meta-tag { padding: 2px 8px; }
+      h1 { font-size: 1.45rem; line-height: 1.35; }
+      .subtitle { font-size: 0.92rem; line-height: 1.65; margin-bottom: 22px; padding-bottom: 16px; }
+      h2 { font-size: 1.12rem; line-height: 1.4; margin: 26px 0 10px; }
+      h2::before { height: 16px; }
+      p { font-size: 0.94rem; line-height: 1.75; margin-bottom: 12px; }
+      ul, ol { margin: 10px 0 16px 20px; font-size: 0.94rem; line-height: 1.75; }
+      li { margin-bottom: 7px; }
+      .highlight-box { padding: 12px 14px; margin: 16px 0; border-radius: 0 10px 10px 0; }
+      .highlight-box p { font-size: 0.92rem; }
+      table { display: block; width: 100%; margin: 16px 0; font-size: 0.92rem; }
+      thead { display: none; }
+      tbody, tr, td { display: block; width: 100%; }
+      tr { border: 1px solid var(--border); border-radius: 10px; margin-bottom: 10px; overflow: hidden; background-color: var(--card-bg); }
+      td { border: none; border-bottom: 1px solid var(--border); padding: 10px 12px; line-height: 1.65; }
+      tr td:last-child { border-bottom: none; }
+      td::before { content: attr(data-label); display: block; margin-bottom: 4px; color: var(--accent); font-size: 0.78rem; font-weight: 600; }
+      code { white-space: normal; overflow-wrap: anywhere; }
+      a { overflow-wrap: anywhere; }
+      footer { padding: 24px 16px; font-size: 0.8rem; }
+      .footer-links { flex-wrap: wrap; gap: 8px 14px; }
     }
   </style>
 </head>
@@ -327,24 +351,24 @@
           </thead>
           <tbody>
             <tr>
-              <td><strong>生辰与档案数据</strong></td>
-              <td>出生年月日时、出生城市经纬度、性别、姓名或代号、命盘备注。</td>
-              <td><strong>纯本地存储</strong>于您设备内部沙盒数据库（tostore/SQLite），不上传云端，不用于身份追踪。</td>
+              <td data-label="数据类型"><strong>生辰与档案数据</strong></td>
+              <td data-label="具体内容">出生年月日时、出生城市经纬度、性别、姓名或代号、命盘备注。</td>
+              <td data-label="处理方式与存储位置"><strong>纯本地存储</strong>于您设备内部沙盒数据库（tostore/SQLite），不上传云端，不用于身份追踪。</td>
             </tr>
             <tr>
-              <td><strong>罗盘与传感器数据</strong></td>
-              <td>地磁计、加速度计、陀螺仪读数。</td>
-              <td><strong>实时本地计算</strong>风水罗盘与方位度数，用完即释，不存储、不回传。</td>
+              <td data-label="数据类型"><strong>罗盘与传感器数据</strong></td>
+              <td data-label="具体内容">地磁计、加速度计、陀螺仪读数。</td>
+              <td data-label="处理方式与存储位置"><strong>实时本地计算</strong>风水罗盘与方位度数，用完即释，不存储、不回传。</td>
             </tr>
             <tr>
-              <td><strong>内购与订阅状态</strong></td>
-              <td>匿名购买凭证（Receipt Token）、VIP 权益有效状态。</td>
-              <td>通过 Google Play Billing / Apple StoreKit 及 RevenueCat SDK 安全验证，用于开通会员特权。</td>
+              <td data-label="数据类型"><strong>内购与订阅状态</strong></td>
+              <td data-label="具体内容">匿名购买凭证（Receipt Token）、VIP 权益有效状态。</td>
+              <td data-label="处理方式与存储位置">通过 Google Play Billing / Apple StoreKit 及 RevenueCat SDK 安全验证，用于开通会员特权。</td>
             </tr>
             <tr>
-              <td><strong>AI 解卦交互文本</strong></td>
-              <td>用户主动发起的解卦问题与卦象符号。</td>
-              <td>仅在用户点击「AI 解卦」时通过加密网络传输至大模型接口生成解读文本，<strong>不包含任何个人身份标识</strong>。</td>
+              <td data-label="数据类型"><strong>AI 解卦交互文本</strong></td>
+              <td data-label="具体内容">用户主动发起的解卦问题与卦象符号。</td>
+              <td data-label="处理方式与存储位置">仅在用户点击「AI 解卦」时通过加密网络传输至大模型接口生成解读文本，<strong>不包含任何个人身份标识</strong>。</td>
             </tr>
           </tbody>
         </table>
@@ -428,24 +452,24 @@
           </thead>
           <tbody>
             <tr>
-              <td><strong>Birth & Chart Profiles</strong></td>
-              <td>Date, time, coordinates of birth city, gender, name/alias, chart notes.</td>
-              <td><strong>Stored strictly locally</strong> in your device sandbox database (tostore/SQLite). Never uploaded to cloud servers.</td>
+              <td data-label="Data Category"><strong>Birth & Chart Profiles</strong></td>
+              <td data-label="Details">Date, time, coordinates of birth city, gender, name/alias, chart notes.</td>
+              <td data-label="Processing &amp; Storage"><strong>Stored strictly locally</strong> in your device sandbox database (tostore/SQLite). Never uploaded to cloud servers.</td>
             </tr>
             <tr>
-              <td><strong>Compass & Sensor Data</strong></td>
-              <td>Magnetometer, accelerometer, and gyroscope readings.</td>
-              <td><strong>Processed in real-time on-device</strong> for compass orientation. Discarded immediately, never recorded.</td>
+              <td data-label="Data Category"><strong>Compass & Sensor Data</strong></td>
+              <td data-label="Details">Magnetometer, accelerometer, and gyroscope readings.</td>
+              <td data-label="Processing &amp; Storage"><strong>Processed in real-time on-device</strong> for compass orientation. Discarded immediately, never recorded.</td>
             </tr>
             <tr>
-              <td><strong>In-App Purchase & Subscriptions</strong></td>
-              <td>Anonymous receipt tokens and entitlement status.</td>
-              <td>Securely validated via Google Play Billing / Apple StoreKit and RevenueCat SDK to manage VIP access.</td>
+              <td data-label="Data Category"><strong>In-App Purchase & Subscriptions</strong></td>
+              <td data-label="Details">Anonymous receipt tokens and entitlement status.</td>
+              <td data-label="Processing &amp; Storage">Securely validated via Google Play Billing / Apple StoreKit and RevenueCat SDK to manage VIP access.</td>
             </tr>
             <tr>
-              <td><strong>AI Interpretation Prompts</strong></td>
-              <td>Hexagram figures and user-submitted questions.</td>
-              <td>Encrypted in transit over HTTPS to AI LLM APIs only when user taps "AI Interpretation". Contains <strong>NO personal identifiable information (PII)</strong>.</td>
+              <td data-label="Data Category"><strong>AI Interpretation Prompts</strong></td>
+              <td data-label="Details">Hexagram figures and user-submitted questions.</td>
+              <td data-label="Processing &amp; Storage">Encrypted in transit over HTTPS to AI LLM APIs only when user taps "AI Interpretation". Contains <strong>NO personal identifiable information (PII)</strong>.</td>
             </tr>
           </tbody>
         </table>

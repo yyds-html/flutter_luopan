@@ -2,7 +2,7 @@
 <html lang="zh-CN">
 <head>
   <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
   <title>用户服务协议与免责条款 - 印占星盘 & 落盘 | Terms of Service</title>
   <meta name="description" content="印占星盘（Vedic）与落盘（LuoPan）用户服务协议、免责声明、VIP 会员订阅条款与自动续订取消指引。">
   <style>
@@ -234,9 +234,38 @@
     .footer-links a { color: var(--text-sub); text-decoration: none; }
     .footer-links a:hover { color: var(--accent); }
 
-    @media (max-width: 600px) {
-      .article-card { padding: 24px 18px; border-radius: 14px; }
-      h1 { font-size: 1.6rem; }
+    @media (max-width: 640px) {
+      html { -webkit-text-size-adjust: 100%; }
+      body { overflow-wrap: anywhere; word-break: break-word; }
+      header { padding: 12px 16px; }
+      .header-content { padding: 12px 16px; }
+      .logo { gap: 8px; font-size: 1rem; }
+      .logo-badge { width: 22px; height: 22px; }
+      .lang-btn { padding: 6px 12px; font-size: 0.8rem; white-space: nowrap; }
+      main { margin: 16px auto 40px; padding: 0 12px; }
+      .article-card { padding: 20px 16px; border-radius: 14px; }
+      .meta { gap: 6px 10px; margin-bottom: 18px; font-size: 0.78rem; }
+      .meta-tag { padding: 2px 8px; }
+      h1 { font-size: 1.45rem; line-height: 1.35; }
+      .subtitle { font-size: 0.92rem; line-height: 1.65; margin-bottom: 22px; padding-bottom: 16px; }
+      h2 { font-size: 1.12rem; line-height: 1.4; margin: 26px 0 10px; }
+      h2::before { height: 16px; }
+      p { font-size: 0.94rem; line-height: 1.75; margin-bottom: 12px; }
+      ul, ol { margin: 10px 0 16px 20px; font-size: 0.94rem; line-height: 1.75; }
+      li { margin-bottom: 7px; }
+      .highlight-box { padding: 12px 14px; margin: 16px 0; border-radius: 0 10px 10px 0; }
+      .highlight-box p { font-size: 0.92rem; }
+      table { display: block; width: 100%; margin: 16px 0; font-size: 0.92rem; }
+      thead { display: none; }
+      tbody, tr, td { display: block; width: 100%; }
+      tr { border: 1px solid var(--border); border-radius: 10px; margin-bottom: 10px; overflow: hidden; background-color: var(--card-bg); }
+      td { border: none; border-bottom: 1px solid var(--border); padding: 10px 12px; line-height: 1.65; }
+      tr td:last-child { border-bottom: none; }
+      td::before { content: attr(data-label); display: block; margin-bottom: 4px; color: var(--accent); font-size: 0.78rem; font-weight: 600; }
+      code { white-space: normal; overflow-wrap: anywhere; }
+      a { overflow-wrap: anywhere; }
+      footer { padding: 24px 16px; font-size: 0.8rem; }
+      .footer-links { flex-wrap: wrap; gap: 8px 14px; }
     }
   </style>
 </head>
@@ -290,24 +319,24 @@
           </thead>
           <tbody>
             <tr>
-              <td><strong>印占星盘排盘</strong></td>
-              <td>现代寿星天文历（tyme）、天文学星历算法（astronomia）、吠陀恒星黄道与岁差计算。</td>
-              <td>北印/南印盘式展示、D1/D9分盘、大运流年推演、八字合婚。</td>
+              <td data-label="服务功能"><strong>印占星盘排盘</strong></td>
+              <td data-label="算法/数据依托">现代寿星天文历（tyme）、天文学星历算法（astronomia）、吠陀恒星黄道与岁差计算。</td>
+              <td data-label="服务定位">北印/南印盘式展示、D1/D9分盘、大运流年推演、八字合婚。</td>
             </tr>
             <tr>
-              <td><strong>风水罗盘方位</strong></td>
-              <td>高精度地磁传感器融合与倾角姿态补偿（地磁北）。</td>
-              <td>传统二十四山、八宅九星方向参考。</td>
+              <td data-label="服务功能"><strong>风水罗盘方位</strong></td>
+              <td data-label="算法/数据依托">高精度地磁传感器融合与倾角姿态补偿（地磁北）。</td>
+              <td data-label="服务定位">传统二十四山、八宅九星方向参考。</td>
             </tr>
             <tr>
-              <td><strong>传统术数起卦</strong></td>
-              <td>周易梅花易数、小六壬等，支持物理大气噪声真随机源（Random.org）。</td>
-              <td>个人思维觉察与传统义理研习。</td>
+              <td data-label="服务功能"><strong>传统术数起卦</strong></td>
+              <td data-label="算法/数据依托">周易梅花易数、小六壬等，支持物理大气噪声真随机源（Random.org）。</td>
+              <td data-label="服务定位">个人思维觉察与传统义理研习。</td>
             </tr>
             <tr>
-              <td><strong>AI 辅助解卦</strong></td>
-              <td>大语言模型（LLM）语义生成与传统卦象意象解析。</td>
-              <td>提供基于卦象的启发式文化解读。</td>
+              <td data-label="服务功能"><strong>AI 辅助解卦</strong></td>
+              <td data-label="算法/数据依托">大语言模型（LLM）语义生成与传统卦象意象解析。</td>
+              <td data-label="服务定位">提供基于卦象的启发式文化解读。</td>
             </tr>
           </tbody>
         </table>
@@ -407,24 +436,24 @@
           </thead>
           <tbody>
             <tr>
-              <td><strong>Vedic Horoscopes</strong></td>
-              <td>Astronomical ephemeris (astronomia), Tyme calendar, sidereal zodiac calculations.</td>
-              <td>North/South Indian chart rendering, divisional charts (D1/D9), Vimshottari Dashas, Ashtakoota compatibility.</td>
+              <td data-label="Feature"><strong>Vedic Horoscopes</strong></td>
+              <td data-label="Underlying Engine">Astronomical ephemeris (astronomia), Tyme calendar, sidereal zodiac calculations.</td>
+              <td data-label="Purpose &amp; Scope">North/South Indian chart rendering, divisional charts (D1/D9), Vimshottari Dashas, Ashtakoota compatibility.</td>
             </tr>
             <tr>
-              <td><strong>Feng Shui Compass</strong></td>
-              <td>Real-time magnetometer fusion with pitch & roll tilt compensation (Magnetic North).</td>
-              <td>Directional guidance without requesting GPS tracking.</td>
+              <td data-label="Feature"><strong>Feng Shui Compass</strong></td>
+              <td data-label="Underlying Engine">Real-time magnetometer fusion with pitch & roll tilt compensation (Magnetic North).</td>
+              <td data-label="Purpose &amp; Scope">Directional guidance without requesting GPS tracking.</td>
             </tr>
             <tr>
-              <td><strong>Classical Divination</strong></td>
-              <td>I Ching, Plum Blossom (Mei Hua), Xiao Liu Ren, backed by true atmospheric noise entropy (Random.org).</td>
-              <td>Philosophical inquiry and contemplative study.</td>
+              <td data-label="Feature"><strong>Classical Divination</strong></td>
+              <td data-label="Underlying Engine">I Ching, Plum Blossom (Mei Hua), Xiao Liu Ren, backed by true atmospheric noise entropy (Random.org).</td>
+              <td data-label="Purpose &amp; Scope">Philosophical inquiry and contemplative study.</td>
             </tr>
             <tr>
-              <td><strong>AI Interpretations</strong></td>
-              <td>Large Language Model (LLM) semantic symbol analysis.</td>
-              <td>Heuristic metaphors based on traditional lore.</td>
+              <td data-label="Feature"><strong>AI Interpretations</strong></td>
+              <td data-label="Underlying Engine">Large Language Model (LLM) semantic symbol analysis.</td>
+              <td data-label="Purpose &amp; Scope">Heuristic metaphors based on traditional lore.</td>
             </tr>
           </tbody>
         </table>
